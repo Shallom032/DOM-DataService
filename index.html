@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Data Service</h1>
+        <form id="dataServiceForm">
+            <label for="userName">Enter your name:</label>
+            <input type="text" id="userName" name="userName" required />
+            <div id="bundleOptions" class="bundle-options">
+                <p>Select a bundle:</p>
+                <label><input type="radio" name="bundle" value="1" required /> 10 shilling - 100MB</label><br />
+                <label><input type="radio" name="bundle" value="2" required/> 15 shilling - 500MB</label><br />
+                <label><input type="radio" name="bundle" value="3" required/> 100 shilling - 1GB</label><br />
+                <label><input type="radio" name="bundle" value="4" required/> 150 shilling - 2GB</label><br />
+                <label><input type="radio" name="bundle" value="5" required/> 100 shilling - 10GB</label>
+            </div>
+            <button type="submit">Buy Bundle</button>
+        </form>
+        <div id="message" class="message"></div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
